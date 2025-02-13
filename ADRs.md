@@ -4,7 +4,7 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 
 ***
 
-## ADR001_NombreDelADR
+## ADR001_EleccionTecnologiaBackend
 
 ***
 
