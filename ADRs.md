@@ -6,7 +6,7 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 
 ## 1 Arquitectura del programa
 
-### [1.1 Tecnología del Backend](https://www.google.com)
+### [1.1 Tecnología del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADR/1.1_EleccionTecnologiaBackend.md)
 
 ***
 
