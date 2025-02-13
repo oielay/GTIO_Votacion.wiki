@@ -34,6 +34,6 @@ La empresa que proveedora deberá dar respuesta justificada a los siguientes pun
 
 * ¿Cómo se plantea la arquitectura del programa? Se requiere un acercamiento inicial a la arquitectura del sistema, aunque se profundizará en el RFI II.
     * Breve respuesta a la pregunta. 
-    * Para entender la justificación de la decisión tomada, véase [ADR006_NombreDelADR](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#ADR001_EleccionTecnologiaBackend.
+    * Para entender la justificación de la decisión tomada, véase [ADR006_NombreDelADR](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#ADR001_EleccionTecnologiaBackend).
 
 ***
