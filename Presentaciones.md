@@ -4,7 +4,7 @@ En esta página se van a encontrar todas las presentaciones para cada una de las
 
 ***
 
-## Presentación 1 - RFI I
+[Presentación 1 - RFI I](https://github.com/oielay/GTIO_Votacion/blob/main/Presentaciones/Presentacion_RFI-I.md) -- [*diapositivas*](https://github.com/oielay/GTIO_Votacion/blob/main/Presentaciones/Presentacion_RFI-I.pdf)
 
 ***
 
