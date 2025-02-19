@@ -7,10 +7,10 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 # ADRs del RFI I
 
 ## 1. Arquitectura del Programa
-
-### &emsp; [1.1. Tecnología del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR001_TecnologiaBackend.md)
-### &emsp; [1.2. Tecnología del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR002_TecnologiaFrontend.md)
-### &emsp; [1.3. Tecnología de la Base de Datos](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR003_TecnologiaBaseDatos.md)
+### &emsp; [1.1. Estructura Interna del Proyecto](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR010_EstructuraInternaDelProyecto.md)
+### &emsp; [1.2. Tecnología del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR001_TecnologiaBackend.md)
+### &emsp; [1.3. Tecnología del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR002_TecnologiaFrontend.md)
+### &emsp; [1.4. Tecnología de la Base de Datos](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR003_TecnologiaBaseDatos.md)
 
 ## 2. Organización
 
@@ -29,8 +29,7 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 
 ### &emsp; [5.1. Herramientas de Gestión de Configuración](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR008_HerramientasDeGestionDeConfiguracion.md)
 ### &emsp; [5.2. Estructura de Commits](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR009_Estructura_De_Commits.md)
-### &emsp; [5.3. Estructura Interna del Proyecto](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR010_EstructuraInternaDelProyecto.md)
-### &emsp; [5.4. Pull Requests](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR011_Pull_Requests.md)
+### &emsp; [5.3. Pull Requests](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR011_Pull_Requests.md)
 
 ## 6. Despliegue en Entorno Local
 
