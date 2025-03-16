@@ -55,3 +55,49 @@ La empresa proveedora deberá dar respuesta justificada a los siguientes puntos:
     * Para entender la justificación de la decisión tomada, véase [Despliegue en Entorno Local](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#6-despliegue-en-entorno-local).
 
 ***
+
+## RFI II. Proyecto Votación - Arquitectura Basada en Microservicios
+
+El RFI completo se puede encontrar en el [aquí](https://github.com/jbraz95/UPNA-GTIO/blob/main/2025/RFI/RFI-II.md). En concreto, se pueden encontrar el contexto y objetivo de este RFI.
+
+Sin embargo, para entender de forma resumida que se logra obtener con este RFI, se han de contestar de forma justificada a las preguntas que se encuentran en la sección a continuación.
+
+### Preguntas del RFI
+La empresa proveedora deberá dar respuesta justificada a los siguientes puntos:
+* ¿Cómo es la metodología y buenas prácticas utilizadas en el desarrollo de un proyecto votación?
+    > * 
+    * Para entender las justificaciones de la decisiones tomadas, véase [Metodología y Buenas Prácticas](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#7-metodología-y-buenas-prácticas).
+
+* ¿Cuáles son los microservicios de los que consiste el sistema votación?
+    > * 
+    * Para entender las justificaciones de la decisiones tomadas, véase [Microservicios](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#8-microservicios).
+
+* ¿Cuál es la funcionalidad de cada uno de los microservicios?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Funcionalidades de los Microservicios](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#9-funcionalidades-de-los-microservicios).
+
+* ¿Cuál es la arquitectura de la solución?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Arquitectura de la Solución](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#10-arquitectura-de-la-solución).
+
+* ¿Cómo es la comunicación entre microservicios?
+    > * 
+    * Para entender las justificaciones de la decisiones tomadas, véase [Comunicación entre Microservicios](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#11-comunicación-entre-microservicios).
+
+* ¿Cómo se despliega el sistema en un entorno de test local? Continuación del anterior RFI.
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Despliegue en Entorno Local](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#12-despliegue-en-entorno-local-continuación-rfi-i).
+
+* ¿Cómo se prueba la funcionalidad del sistema en un entorno de test local?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Prueba de Funcionalidades](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#13-prueba-de-funcionalidades).
+
+* ¿Cómo se lleva a cabo la autenticación, autorización y auditoria del sistema?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Autenticación, Autorización y Auditoría](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#14-autenticación-autorización-y-auditoría).
+
+* ¿Por qué es escalable y elástica la solución?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Escalabilidad y Elasticidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#15-escalabilidad-y-elasticidad).
+
+***
