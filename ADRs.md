@@ -7,6 +7,7 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 # ADRs del RFI I
 
 ## 1. Arquitectura del Programa
+
 ### &emsp; [1.1. Arquitectura del Proyecto](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR010_ArquitecturaDelProyecto.md)
 ### &emsp; [1.2. Tecnología del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR001_TecnologiaBackend.md)
 ### &emsp; [1.3. Tecnología del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR002_TecnologiaFrontend.md)
@@ -38,6 +39,44 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 ***
 
 # ADRs del RFI II
+
+## 7. Metodología y Buenas Prácticas
+
+### &emsp; [7.1. Integración Continua y Linting del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR013_MetodologiaYBuenasPracticasBackend.md)
+### &emsp; [7.2. Integración Continua y Linting del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR014_MetodologiaYBuenasPracticasFrontend.md)
+
+## 8. Microservicios
+
+### &emsp; [8.1. Microservicios del sistema](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR015_Microservicios.md)
+
+## 9. Funcionalidades de los Microservicios
+
+### &emsp; [9.1. Funcionalidades de cada Microservicio](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR016_FuncionalidadDeMicroservicios.md)
+
+## 10. Arquitectura de la Solución
+
+### &emsp; [10.1. Arquitectura de la Solución](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR017_ArquitecturaDeLaSolucion.md)
+
+## 11. Comunicación entre Microservicios
+
+### &emsp; [11.1. Comunicación entre Microservicios](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR018_ComunicaciónEntreServicios.md)
+
+## 12. Despliegue en Entorno Local ([Continuación RFI I](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#6-despliegue-en-entorno-local))
+
+### &emsp; [12.1. Despliegue en Entorno Local](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR019_DespliegueEnEntornoLocal.md)
+
+## 13. Prueba de Funcionalidades
+
+### &emsp; [13.1. Testing de las Funcionalidades del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR020_ProbarFuncionalidadesBackend.md)
+### &emsp; [13.2. Testing de las Funcionalidades del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR021_ProbarFuncionalidadesFrontend.md)
+
+## 14. Autenticación, Autorización y Auditoría
+
+### &emsp; [14.1. Autenticación, Autorización y Auditoría del Sistema](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR022_AutenticacionAutorizacionYAuditoria.md)
+
+## 15. Escalabilidad y Elasticidad
+
+### &emsp; [15.1. Escalabilidad y Elasticidad de la Solución](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR023_SolucionEscalabeYElastica.md)
 
 ***
 
