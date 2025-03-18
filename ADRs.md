@@ -42,8 +42,9 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 
 ## 7. Metodología y Buenas Prácticas
 
-### &emsp; [7.1. Integración Continua y Linting del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR013_MetodologiaYBuenasPracticasBackend.md)
-### &emsp; [7.2. Integración Continua y Linting del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR014_MetodologiaYBuenasPracticasFrontend.md)
+### &emsp; [7.1. Metodología](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR024_Metodologia.md)
+### &emsp; [7.2. Integración Continua y Linting del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR013_BuenasPracticasBackend.md)
+### &emsp; [7.3. Integración Continua y Linting del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR014_BuenasPracticasFrontend.md)
 
 ## 8. Microservicios
 
