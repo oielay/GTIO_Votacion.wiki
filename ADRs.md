@@ -68,8 +68,8 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 
 ## 13. Prueba de Funcionalidades
 
-### &emsp; [13.1. Testing de las Funcionalidades del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR020_ProbarFuncionalidadesBackend.md)
-### &emsp; [13.2. Testing de las Funcionalidades del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR021_ProbarFuncionalidadesFrontend.md)
+### &emsp; [13.1. Testing de las Funcionalidades del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR020_ProbarFuncionalidadesBackendEnEntornoLocal.md)
+### &emsp; [13.2. Testing de las Funcionalidades del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR021_ProbarFuncionalidadesFrontendEnEntornoLocal.md)
 
 ## 14. Autenticación, Autorización y Auditoría
 
