@@ -60,7 +60,7 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 
 ## 11. Comunicación entre Microservicios
 
-### &emsp; [11.1. Comunicación entre Microservicios](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR018_ComunicaciónEntreServicios.md)
+### &emsp; [11.1. Comunicación entre Microservicios](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR018_ComunicacionEntreServicios.md)
 
 ## 12. Despliegue en Entorno Local ([Continuación RFI I](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR012_DespliegueEnEntornoLocal.md))
 
