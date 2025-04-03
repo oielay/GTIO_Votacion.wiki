@@ -65,39 +65,44 @@ Sin embargo, para entender de forma resumida que se logra obtener con este RFI, 
 ### Preguntas del RFI
 La empresa proveedora deberá dar respuesta justificada a los siguientes puntos:
 * ¿Cómo es la metodología y buenas prácticas utilizadas en el desarrollo de un proyecto votación?
-    > * 
+    > * Para la metodología, veáse el contenido del [ADR024](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR024_Metodologia.md). Es extensa y relevante, difícil de resumir.
+    > * Para la buenas prácticas, hemos automatizado un sistema de linting de código para asegurar que seguimos las convenciones de buenas prácticas en el desarrollo de la aplicación. Este proceso de linting está integrado en el [CI](https://github.com/oielay/GTIO_Votacion/actions) del proyecto. Para el backend, usamos StyleCop y para el frontend ESLint.
     * Para entender las justificaciones de la decisiones tomadas, véase [Metodología y Buenas Prácticas](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#7-metodología-y-buenas-prácticas).
 
 * ¿Cuáles son los microservicios de los que consiste el sistema votación?
-    > * 
+    > * Microservicio de candidatos
+    > * Microservicios de usuarios
+    > * Microservicio de autenticacion/autorizacion
     * Para entender las justificaciones de la decisiones tomadas, véase [Microservicios](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#8-microservicios).
 
 * ¿Cuál es la funcionalidad de cada uno de los microservicios?
-    > * 
+    > * Microservicio de candidatos: Se gestiona toda la información relacionada con los participantes.
+    > * Microservicios de usuarios: Se gestiona el registro y login de los usuarios. 
+    > * Microservicio de autenticacion/autorizacion: Se gestiona el acceso a los endpoints de la API de candidatos. 
     * Para entender la justificación de la decisión tomada, véase [Funcionalidades de los Microservicios](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#9-funcionalidades-de-los-microservicios).
 
 * ¿Cuál es la arquitectura de la solución?
-    > * 
+    > * Contamos con una arquitectura basada en contenedores. Permite añadir nuevas utilidades y microservicios de forma muy sencilla una vez el sistema está en marcha.
     * Para entender la justificación de la decisión tomada, véase [Arquitectura de la Solución](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#10-arquitectura-de-la-solución).
 
 * ¿Cómo es la comunicación entre microservicios?
-    > * 
+    > * La comunicación entre microservicios se hace con docker-compose. Docker-compose maneja automáticamente la comunicación entre contenedores a través de redes internas y simplifica la orquestación de servicios definidos en el archivo docker-compose.yml.
     * Para entender las justificaciones de la decisiones tomadas, véase [Comunicación entre Microservicios](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#11-comunicación-entre-microservicios).
 
 * ¿Cómo se despliega el sistema en un entorno de test local? Continuación del anterior RFI.
-    > * 
+    > * En el [README](https://github.com/oielay/GTIO_Votacion/blob/main/README.md) del repositorio se encuentra una guía de instalación y desplique para que el usuario pueda seguirla de forma sencilla y concisa. Pero en resumen, el despliegue del sistema se realiza con comandos de docker-compose.
     * Para entender la justificación de la decisión tomada, véase [Despliegue en Entorno Local](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#12-despliegue-en-entorno-local-continuación-rfi-i).
 
 * ¿Cómo se prueba la funcionalidad del sistema en un entorno de test local?
-    > * 
+    > * Para ello se han realizado test de las distintas funcionalidades que se encuentran tanto en el frontend como en el backend.
     * Para entender la justificación de la decisión tomada, véase [Prueba de Funcionalidades](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#13-prueba-de-funcionalidades).
 
 * ¿Cómo se lleva a cabo la autenticación, autorización y auditoria del sistema?
-    > * 
+    > * Se ha elegido JWT para la autenticación y autorización debido a su sencillez, felxibilidad y seguridad.
     * Para entender la justificación de la decisión tomada, véase [Autenticación, Autorización y Auditoría](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#14-autenticación-autorización-y-auditoría).
 
 * ¿Por qué es escalable y elástica la solución?
-    > * 
+    > * Debido a la arquitectura organizada en contenedores de Docker, la aplicación puede escalar con facilidad de forma horizontal, garantizando también la elasticidad de la misma.
     * Para entender la justificación de la decisión tomada, véase [Escalabilidad y Elasticidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#15-escalabilidad-y-elasticidad).
 
 ***
