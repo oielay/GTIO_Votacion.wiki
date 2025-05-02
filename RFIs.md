@@ -135,7 +135,7 @@ Sin embargo, para entender de forma resumida que se logra obtener con este RFI, 
     * Para entender la justificación de la decisión tomada, véase [Despliegue Continuo (CD)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#19-despliegue-continuo).
 
 * ¿Teneis alguna prueba del sistema funcionando?
-    > * El sistema funcionando se puede hayar en el siguiente enlace: [Proyecto Votación](Enlace).
+    > * El sistema funcionando se puede hallar en el siguiente enlace: [Proyecto Votación](Enlace).
     * Además, se cuenta (o se ha contado) con la demo realizada el día 7 de mayo en la presentación del RFI.
 
 * ¿Por qué es escalable y elástica la solución?
