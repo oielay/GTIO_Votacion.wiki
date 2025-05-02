@@ -82,3 +82,30 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 ***
 
 # ADRs del RFI III
+
+## 16. Integración Continua
+
+### &emsp; [16.1. Integración Continua y Linting del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR013_BuenasPracticasBackend.md)
+### &emsp; [16.2. Integración Continua y Linting del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR014_BuenasPracticasFrontend.md)
+### &emsp; [16.3. Testing de las Funcionalidades del Backend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR020_ProbarFuncionalidadesBackendEnEntornoLocal.md)
+### &emsp; [16.4. Testing de las Funcionalidades del Frontend](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR021_ProbarFuncionalidadesFrontendEnEntornoLocal.md)
+
+## 17. Arquitectura en AWS
+
+### &emsp; [17.1. Arquitectura en AWS](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR026_ArquitecturaAWS.md)
+
+## 18. Servicios de AWS
+
+### &emsp; [18.1. Servicios de AWS](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR025_ServiciosAWS.md)
+
+## 19. Despliegue Continuo
+
+### &emsp; [19.1. Plan de Despliegue](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR027_PlanDeDespliegue.md)
+
+## 20. Escalabilidad y Elasticidad (Continuación RFI II)
+
+### &emsp; [20.1. Escalabilidad y Elasticidad de la Solución](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR028_SolucionEscalabeYElastica.md)
+
+## 21. Costes de la Solución
+
+### &emsp; [21.1. Costes de la Solución](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR029_CostesSolucion.md)
