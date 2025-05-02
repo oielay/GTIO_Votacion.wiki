@@ -106,3 +106,42 @@ La empresa proveedora deberá dar respuesta justificada a los siguientes puntos:
     * Para entender la justificación de la decisión tomada, véase [Escalabilidad y Elasticidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#15-escalabilidad-y-elasticidad).
 
 ***
+
+## RFI III. Proyecto Votación - CI/CD & Arquitectura Cloud
+
+El RFI completo se puede encontrar en el [aquí](https://github.com/jbraz95/UPNA-GTIO/blob/main/2025/RFI/RFI-III.md). En concreto, se pueden encontrar el contexto y objetivo de este RFI.
+
+Sin embargo, para entender de forma resumida que se logra obtener con este RFI, se han de contestar de forma justificada a las preguntas que se encuentran en la sección a continuación.
+
+### Preguntas del RFI
+* ¿Cuáles son los procesos de CI?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Integración Continua (CI)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#16-integración-continua).
+
+* ¿Cuáles son las herramientas CI?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Integración Continua (CI)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#16-integración-continua).
+
+* ¿Cuál es la arquitectura en AWS de la solución?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Arquitectura en AWS](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#17-arquitectura-en-aws).
+
+* ¿Qué servicios de AWS requiere el sistema?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Servicios de AWS](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#18-servicios-de-aws).
+
+* ¿Cuál es el plan de despliegue?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Despliegue continuo (CD)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#19-despliegue-continuo).
+
+* ¿Teneis alguna prueba del sistema funcionando?
+    > * El sistema funcionando se puede hayar en el siguiente enlace: [Proyecto Votación](Enlace).
+    * Además, se cuenta (o se ha contado) con la demo realizada el día 7 de mayo en la presentación del RFI.
+
+* ¿Por qué es escalable y elástica la solución?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Escalabilidad y Elasticidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#20-escalabilidad-y-elasticidad-continuación-rfi-ii).
+
+* ¿Cuáles serán los costes de la solución?
+    > * 
+    * Para entender la justificación de la decisión tomada, véase [Costes de la solución](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#21-costes-de-la-solución).
