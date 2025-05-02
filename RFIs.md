@@ -132,7 +132,7 @@ Sin embargo, para entender de forma resumida que se logra obtener con este RFI, 
 
 * ¿Cuál es el plan de despliegue?
     > * 
-    * Para entender la justificación de la decisión tomada, véase [Despliegue continuo (CD)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#19-despliegue-continuo).
+    * Para entender la justificación de la decisión tomada, véase [Despliegue Continuo (CD)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#19-despliegue-continuo).
 
 * ¿Teneis alguna prueba del sistema funcionando?
     > * El sistema funcionando se puede hayar en el siguiente enlace: [Proyecto Votación](Enlace).
@@ -144,4 +144,4 @@ Sin embargo, para entender de forma resumida que se logra obtener con este RFI, 
 
 * ¿Cuáles serán los costes de la solución?
     > * 
-    * Para entender la justificación de la decisión tomada, véase [Costes de la solución](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#21-costes-de-la-solución).
+    * Para entender la justificación de la decisión tomada, véase [Costes de la Solución](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#21-costes-de-la-solución).
