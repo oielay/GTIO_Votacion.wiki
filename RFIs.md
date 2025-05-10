@@ -115,23 +115,34 @@ Sin embargo, para entender de forma resumida que se logra obtener con este RFI, 
 
 ### Preguntas del RFI
 * ¿Cuáles son los procesos de CI?
-    > * 
+    > * Los procesos de CI en el proyecto son linting y testeo tanto del frontend como del backend.
     * Para entender la justificación de la decisión tomada, véase [Integración Continua (CI)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#16-integración-continua).
 
 * ¿Cuáles son las herramientas CI?
-    > * 
+    > * La herramienta empleada para el CI, dada su integración con el propio repositorio, es [GitHub Actions](https://github.com/oielay/GTIO_Votacion/actions).
     * Para entender la justificación de la decisión tomada, véase [Integración Continua (CI)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#16-integración-continua).
 
 * ¿Cuál es la arquitectura en AWS de la solución?
-    > * 
+    > * Se ha optado por una arquitectura de microservicios con API Gateway de AWS en lugar de Kong, debido a su integración nativa con AWS, escalabilidad automática y no requerir imágenes Docker. Para la observabilidad, se ha elegido Grafana por su fácil integración con CloudWatch, interfaz personalizable y costos más bajos en ciertas configuraciones, aunque requiere gestión propia de infraestructura. Además, se ha reemplazado el contenedor de SQL Server por Amazon RDS, debido a su integración con AWS, facilidad de configuración y capacidad de escalar y gestionar bases de datos de manera sencilla.
     * Para entender la justificación de la decisión tomada, véase [Arquitectura en AWS](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#17-arquitectura-en-aws).
 
 * ¿Qué servicios de AWS requiere el sistema?
-    > * 
+    > * VPC (Virtual Private Cloud)
+    > * ECR (Elastic Container Registry)
+    > * RDS (Relational Database Service)
+    > * ECS (Elastic Container Service)
+    > * Clúster de ECS
+    > * Definición de tarea (Task Definition)
+    > * Tarea (Task)
+    > * EC2 (Elastic Compute Cloud)
+    > * Grupo de seguridad (Security Group)
+    > * ELB (Elastic Load Balancing)
+    > * API Gateway
+    > * CloudWatch
     * Para entender la justificación de la decisión tomada, véase [Servicios de AWS](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#18-servicios-de-aws).
 
 * ¿Cuál es el plan de despliegue?
-    > * 
+    > * Véase los pasos a seguir para desplegar nuestro proyecto en el [README](https://github.com/oielay/GTIO_Votacion/blob/main/README.md) del proyecto.
     * Para entender la justificación de la decisión tomada, véase [Despliegue Continuo (CD)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#19-despliegue-continuo).
 
 * ¿Teneis alguna prueba del sistema funcionando?
@@ -139,9 +150,24 @@ Sin embargo, para entender de forma resumida que se logra obtener con este RFI, 
     * Además, se cuenta (o se ha contado) con la demo realizada el día 7 de mayo en la presentación del RFI.
 
 * ¿Por qué es escalable y elástica la solución?
-    > * 
+    > * Escalabilidad horizontal: ECS ajusta automáticamente los servicios según el uso de CPU o memoria, ideal para aplicaciones con cargas variables.
+    > * Elasticidad en tiempo real: La infraestructura se adapta dinámicamente al tráfico, gestionando contenedores automáticamente.
+    > * Desacoplamiento con S3: Almacena grandes volúmenes de datos sin afectar el rendimiento del backend, usándose como almacenamiento para archivos como el .env.
+    > * Automatización con Terraform: La infraestructura como código garantiza despliegues consistentes, controlados y auditables.
+    > * Entregas rápidas con ECR y CI/CD: ECR facilita el acceso y almacenamiento rápido de imágenes de contenedor, optimizando la integración continua.
     * Para entender la justificación de la decisión tomada, véase [Escalabilidad y Elasticidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#20-escalabilidad-y-elasticidad-continuación-rfi-ii).
 
 * ¿Cuáles serán los costes de la solución?
-    > * 
     * Para entender la justificación de la decisión tomada, véase [Costes de la Solución](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#21-costes-de-la-solución).
+
+| Servicio        | Cantidad | Tipo                   | Coste estimado        |
+|-----------------|----------|------------------------|-----------------------|
+| EC2             | 4        | t2.micro               | ~28 €/mes             |
+| RDS             | 1        | db.t2.micro + 30GB     | ~25 €/mes             |
+| ECR             | 2        | 1 GB cada uno          | ~0.60 €/mes           |
+| ELB             | 1        | ALB                    | ~16 €/mes             |
+| S3              | 2        | 10 GB cada uno + peticiones | ~0.60 €/mes      |
+| Secrets Manager | 2        | 2 secretos             | ~0.80 €/mes           |
+| API Gateway     | 1        | 1 API básica (~1M peticiones/mes) | ~3 €/mes   |
+| CloudWatch      | —        | Logs + métricas básicas| ~2 €/mes              |
+| **Total estimado** | —     | —                      | **~70-75 €/mes**      |
