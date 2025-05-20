@@ -157,17 +157,51 @@ Sin embargo, para entender de forma resumida que se logra obtener con este RFI, 
     > * Entregas rápidas con ECR y CI/CD: ECR facilita el acceso y almacenamiento rápido de imágenes de contenedor, optimizando la integración continua.
     * Para entender la justificación de la decisión tomada, véase [Escalabilidad y Elasticidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#20-escalabilidad-y-elasticidad-continuación-rfi-ii).
 
-* ¿Cuáles serán los costes de la solución?
+* ¿Cuáles serán los costes de la solución? (Actualizado para RFP)
     * Para entender la justificación de la decisión tomada, véase [Costes de la Solución](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#21-costes-de-la-solución).
 
-| Servicio        | Cantidad | Tipo                   | Coste estimado        |
-|-----------------|----------|------------------------|-----------------------|
-| EC2             | 4        | t2.micro               | ~28 €/mes             |
-| RDS             | 1        | db.t2.micro + 30GB     | ~25 €/mes             |
-| ECR             | 2        | 1 GB cada uno          | ~0.60 €/mes           |
-| ELB             | 1        | ALB                    | ~16 €/mes             |
-| S3              | 2        | 10 GB cada uno + peticiones | ~0.60 €/mes      |
-| Secrets Manager | 2        | 2 secretos             | ~0.80 €/mes           |
-| API Gateway     | 1        | 1 API básica (~1M peticiones/mes) | ~3 €/mes   |
-| CloudWatch      | —        | Logs + métricas básicas| ~2 €/mes              |
-| **Total estimado** | —     | —                      | **~70-75 €/mes**      |
+| Servicio           | Cantidad | Tipo                          | Coste estimado |
+| ------------------ | -------- | ----------------------------- | -------------- |
+| EC2                | 4        | t2.micro                      | \~34 €/mes     |
+| RDS                | 1        | db.t3.micro + 20GB            | \~18 €/mes     |
+| ELB                | 1        | ALB                           | \~16 €/mes     |
+| ECR                | 2        | 1 GB cada uno (estimado)      | \~0.20 €/mes   |
+| API Gateway        | 1        | Básica (\~<1M peticiones/mes) | variable (\~3.5 €/1M requests) |
+| CloudWatch         | —        | Logs, métricas                | variable (\~0.55 €/GB) |
+| Secrets Manager    | 2        | 2 secretos                    | \~0.80 €/mes   |
+| **Total estimado** | —        | —                             | **\~69 €/mes** |
+
+***
+
+## RFP. Proyecto Votación
+
+El RFP completo se puede encontrar en el [aquí](https://github.com/jbraz95/UPNA-GTIO/blob/main/2025/RFI/RFP.md). En concreto, se pueden encontrar el contexto y objetivo de este RFP.
+
+Sin embargo, para entender de forma resumida que se logra obtener con este RFI, se han de contestar de forma justificada a las preguntas que se encuentran en la sección a continuación.
+
+### Preguntas del RFP
+
+* Todas las preguntas anunciadas en los RFI anteriores.
+    > * Se pueden encontrar los enlaces a los ADR más arriba.
+
+* ¿Cómo se despliega el sistema en AWS?
+    > * El sistema se despliega tal como se hacía en el RFI III. Véase los pasos a seguir para desplegar nuestro proyecto en el [README](https://github.com/oielay/GTIO_Votacion/blob/main/README.md) del proyecto.
+    * Para entender la justificación de la decisión tomada, véase [Despliegue Continuo (CD)](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#19-despliegue-continuo).
+
+* ¿Cuáles son las métricas/logs para evaluar el funcionamiento del sistema?
+    > * Las métricas/logs para evaluar el funcionamiento del sistema son las métricas a las que CloudWatch tiene acceso de los siguientes servicios:<br>
+&emsp;&emsp;&emsp; ECS
+&emsp;&emsp;&emsp; EC2
+&emsp;&emsp;&emsp; RDS
+&emsp;&emsp;&emsp; ELB
+&emsp;&emsp;&emsp; API Gateway
+&emsp;&emsp;&emsp; CloudWatch Logs
+    * Para entender la justificación de la decisión tomada, véase [Métricas](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#20-métricas).
+
+* ¿Cuál es la arquitectura del sistema de métricas/logs?
+    > * Dashboards en CloudWatch la observabilidad para métricas y logs y Grafana para la observabilidad de la base de datos. El CloudWatch es un servicio por defecto de AWS y para Grafana tenemos una imagen docker la cual se sirve mediante un servicio ECS (al igual que el frontend y api).
+    * Para entender la justificación de la decisión tomada, véase [Observabilidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#21-observabilidad).
+
+* ¿Cómo se visualizan esas métricas/logs?
+    > * Las métricas se visualizan en Cloudwatch. Por otro lado, tenemos en Grafana un dashboard con información de los votos de los candidatos.
+    * Para entender la justificación de la decisión tomada, véase [Observabilidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#21-observabilidad).
