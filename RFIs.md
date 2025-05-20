@@ -196,12 +196,12 @@ Sin embargo, para entender de forma resumida que se logra obtener con este RFI, 
 &emsp;&emsp;&emsp; ELB
 &emsp;&emsp;&emsp; API Gateway
 &emsp;&emsp;&emsp; CloudWatch Logs
-    * Para entender la justificación de la decisión tomada, véase [Métricas](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#20-métricas).
+    * Para entender la justificación de la decisión tomada, véase [Métricas](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#22-métricas).
 
 * ¿Cuál es la arquitectura del sistema de métricas/logs?
     > * Dashboards en CloudWatch la observabilidad para métricas y logs y Grafana para la observabilidad de la base de datos. El CloudWatch es un servicio por defecto de AWS y para Grafana tenemos una imagen docker la cual se sirve mediante un servicio ECS (al igual que el frontend y api).
-    * Para entender la justificación de la decisión tomada, véase [Observabilidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#21-observabilidad).
+    * Para entender la justificación de la decisión tomada, véase [Observabilidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#23-observabilidad).
 
 * ¿Cómo se visualizan esas métricas/logs?
     > * Las métricas se visualizan en Cloudwatch. Por otro lado, tenemos en Grafana un dashboard con información de los votos de los candidatos.
-    * Para entender la justificación de la decisión tomada, véase [Observabilidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#21-observabilidad).
+    * Para entender la justificación de la decisión tomada, véase [Observabilidad](https://github.com/oielay/GTIO_Votacion/wiki/ADRs#23-observabilidad).
