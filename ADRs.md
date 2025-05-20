@@ -109,3 +109,13 @@ En esta página se van a encontrar todos los ADRs necesarios para justificar las
 ## 21. Costes de la Solución
 
 ### &emsp; [21.1. Costes de la Solución](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR029_CostesSolucion.md)
+
+# ADRs del RFP
+
+## 22. Métricas
+
+### &emsp; [22.1. Métricas](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR030_Metricas.md)
+
+## 23. Observabilidad
+
+### &emsp; [23.1. Observabilidad](https://github.com/oielay/GTIO_Votacion/blob/main/ADRs/ADR031_Observabilidad.md)
